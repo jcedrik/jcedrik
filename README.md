@@ -4,12 +4,21 @@
 
 ### About me
 
-- 🎓 Software engineering at **Université Laval**, concurrent B.Sc. in cybersecurity at **Polytechnique Montréal**
-- 💼 **AI Engineer intern at CN**, building multi-agent LLM systems (Google ADK, Gemini, Vertex AI) with guardrails on input and output
+- 🎓 Software engineering at **Université Laval**, concurrent B.Sc. in cybersecurity at **Polytechnique Montréal** (graduating May 2027)
+- 💼 **AI Engineer intern at CN** since May 2026, building multi-agent LLM systems that automate the software development lifecycle (Google ADK, Gemini, Vertex AI). I built the Validator agent and the self-healing loop. Third term: January to May 2027
 - 🛡️ Security of LLM applications is my angle: I build the agents at work and the tools that catch their failure modes on my own time
-- 🎯 Offensive web security: **eWPT** certified, preparing the **Burp Suite Certified Practitioner (BSCP)**
+- 🎯 Offensive web security: **eWPT** certified
+- 🧑‍🏫 **Training Lead**, Université Laval AI Club (CIA): organizing AI workshops open to every Université Laval student
 - ⚛️ Lately also building a real-time quantum error correction decoder, from simulation to FPGA
 - 🌎 [jcedrik.com](https://jcedrik.com) · 📫 **jcedrik100@gmail.com**
+
+### Recently
+
+- **Dec 2026** · Shipped [canary 0.2.1](https://github.com/jcedrik/canary/releases/tag/v0.2.1): it now reads Python files the ways CPython 3.9 to 3.13 read them, and I published a [security advisory](https://github.com/jcedrik/canary/security/advisories/GHSA-jg3g-h5mv-xh76) for 6 issues fixed in canary itself
+- **Dec 2026** · Became Training Lead at the Université Laval AI Club (CIA)
+- **Nov 2026** · 🏆 **1st place, CN × Google AI hackathon** with team RailGuard AI: AI validation of CapEx vs OpEx invoices, prototype built on Google Antigravity with Gemini. I was the team's only developer
+- **Oct 2026** · Built [canary-agent](https://github.com/jcedrik/canary-agent) at the Meta Global AI Developer Hackathon and published canary 0.2.0 on PyPI
+- **Oct 2026** · UnitedCTF 2026: 16th overall, 3rd among Université Laval participants (46 challenges solved across 10 categories)
 
 ---
 
@@ -17,12 +26,12 @@
 
 | | What it is | Proof |
 |---|---|---|
-| [**canary**](https://github.com/jcedrik/canary) | Static security scanner for LLM and agent code: prompt-injection sinks, tool over-privilege, leaked keys, PII in logs. SARIF, GitHub Action, OWASP LLM Top 10 mapping. `pip install canary-sast` | Benchmarked on 10 public LLM repos, every finding reviewed: 94 % precision on the injection rule, 2,231 to 222 findings between v0.1 and v0.2 |
-| [**canary-agent**](https://github.com/jcedrik/canary-agent) | AI triage-and-fix agent on top of canary, built for the **Meta Global AI Developer Hackathon** (Indie track). Muse Spark decides which findings are real, writes a patch, and the patch is kept only if canary re-scans clean and the project's tests still pass. Taint tracking, agentic detectors (OWASP Agentic Top 10), tree-sitter JS/TS rules, MCP server for scan-as-you-code, CI gate | 90 % agreement with 77 expert labels, 95 % precision; on 10 open-source agent projects (autogen, crewAI, MetaGPT, Haystack...) it cut 119 raw findings to 37 confirmed, 14 reaching a tool or shell |
+| [**canary**](https://github.com/jcedrik/canary) | Static security scanner for LLM and agent code: prompt-injection sinks, tool over-privilege, leaked keys, PII in logs. Reads a Python file each way CPython 3.9 to 3.13 was seen to read it (coding declarations, byte order marks, NUL bytes), so those tricks no longer hide code from the scan. SARIF, GitHub Action, OWASP LLM Top 10 mapping, STRIDE threat model. `pip install canary-sast` | Benchmarked on 10 public LLM repos (4,525 files): 2,230 to 222 findings between v0.1 and v0.2 (1,396 to 222 on files both versions read), 94 % precision on the injection rule (first-pass labels, not yet confirmed by me). v0.2.1 catches all 35 files built to hide code from it (v0.2.0: 8); 481 passing tests (plus 36 known bypasses kept as expected failures), CI on Python 3.9 to 3.13; [published advisory](https://github.com/jcedrik/canary/security/advisories/GHSA-jg3g-h5mv-xh76) for its own fixed vulnerabilities |
+| [**canary-agent**](https://github.com/jcedrik/canary-agent) | AI triage-and-fix agent on top of canary, built for the **Meta Global AI Developer Hackathon** (Indie track). Muse Spark decides which findings are real, writes a patch, and the patch is kept only if canary re-scans clean and the project's tests still pass. Taint tracking, agentic detectors (OWASP Agentic Top 10), tree-sitter JS/TS rules, MCP server for scan-as-you-code, CI gate | 90 % agreement with the 77 benchmark labels (first pass, not yet confirmed by me), 95 % precision; on 10 open-source agent projects (autogen, crewAI, MetaGPT, Haystack...) it cut 119 raw findings to 37 the agent kept, 14 reaching a tool or shell (agent verdicts, not checked by hand) |
 | [**backlog**](https://github.com/jcedrik/backlog) | Real-time quantum error correction decoder from scratch: weighted Union-Find in C++, streaming with parallel windows, Union-Find core in VHDL. Rotated surface code, circuit-level noise from Stim, compared against PyMatching 2 | 12.8 M shots: threshold 0.77 % vs PyMatching's 0.75 %, 15 to 19 % faster at p = 0.1 % from d = 9; bit-exact vs reference on 75,000 fuzzed cases, 18/18 injected bugs caught; 94.5 MHz after place and route on iCE40 |
 | [**forge**](https://github.com/jcedrik/forge) | Delivery pipeline that refuses insecure code at build (canary), deploys AWS infra compliant by construction (CloudFormation + 8 cfn-guard rules mapped to PCI DSS / NIST / ISO 27001) and detects attacks at runtime (triage) | Three failure demos the gates refuse, run in CI; cost line by line, zero after `make destroy` |
 | [**triage**](https://github.com/jcedrik/triage) | SOC alert correlation: Suricata or JSON in, ranked ATT&CK-mapped incidents out, KQL for Sentinel | Labelled benchmark in CI: 100 % campaign recall, 0 % false-positive rate after a scoring fix that was found by measuring (it was 10.9 %) |
-| [**CommUnique**](https://github.com/jcedrik/communique) | iOS app on the App Store: photo of a sign, OCR, 7-rule deterministic compliance report with legal citations. Anonymous by design, EXIF stripped, 90-day deletion | ~1,000 automated tests, validated against regulator examples and court rulings |
+| [**CommUnique**](https://github.com/jcedrik/communique-showcase) | iOS app on the App Store: photo of a sign, OCR, 7-rule deterministic compliance report with legal citations. Anonymous by design, EXIF stripped, 90-day deletion | ~1,000 automated tests, validated against regulator examples and court rulings |
 | [**sentinel**](https://github.com/jcedrik/sentinel) | C++17 detection engine on a from-scratch Aho-Corasick automaton | Measured: 77x faster than naive at 10,000 signatures; compressing the transition table bought 1.9x |
 | [**sumi**](https://jcedrik.github.io/sumi/) | A small ink-timing game in one HTML file | Playable |
 
