@@ -20,18 +20,16 @@
 - **Oct 2026** · Built [canary-agent](https://github.com/jcedrik/canary-agent) at the Meta Global AI Developer Hackathon and published canary 0.2.0 on PyPI
 - **Oct 2026** · UnitedCTF 2026: 16th overall, 3rd among Université Laval participants (46 challenges solved across 10 categories)
 
-### My apps on the App Store
+### Apps
 
 <table>
   <tr>
     <td align="center" width="160">
-      <a href="https://apps.apple.com/ca/app/communique/id6797602279"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/f6/83/78f683aa-63c3-dcf2-6e78-1cfe07ce920f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.png" width="80" height="80" alt="CommUnique app icon"></a><br>
-      <a href="https://apps.apple.com/ca/app/communique/id6797602279"><b>CommUnique</b></a><br>
-      <sub>Quebec storefront sign compliance</sub>
+      <a href="https://apps.apple.com/ca/app/communique/id6797602279"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/f6/83/78f683aa-63c3-dcf2-6e78-1cfe07ce920f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.png" width="80" height="80" alt=""><br><b>CommUnique</b></a><br>
+      <sub>Quebec sign-rule checker</sub>
     </td>
     <td align="center" width="160">
-      <a href="https://apps.apple.com/ca/app/charades-qc-quebec-party-game/id6837011686"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/97/dc/e797dc32-c6a8-390c-02bf-1f0a2393cb60/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.png" width="80" height="80" alt="Charades QC app icon"></a><br>
-      <a href="https://apps.apple.com/ca/app/charades-qc-quebec-party-game/id6837011686"><b>Charades QC</b></a><br>
+      <a href="https://apps.apple.com/ca/app/charades-qc-quebec-party-game/id6837011686"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/97/dc/e797dc32-c6a8-390c-02bf-1f0a2393cb60/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.png" width="80" height="80" alt=""><br><b>Charades QC</b></a><br>
       <sub>Quebec party game, FR/EN</sub>
     </td>
   </tr>
@@ -39,7 +37,7 @@
 
 ### Organizations
 
-<a href="https://github.com/cia-ulaval"><img src="https://github.com/cia-ulaval.png?size=80" width="48" height="48" alt="Université Laval AI Club (CIA)"></a> &nbsp; **[Université Laval AI Club (CIA)](https://github.com/cia-ulaval)**, Training Lead
+<a href="https://github.com/cia-ulaval"><img src="https://github.com/cia-ulaval.png?size=96" width="48" height="48" alt=""> &nbsp;<b>Université Laval AI Club (CIA)</b></a>
 
 ---
 
